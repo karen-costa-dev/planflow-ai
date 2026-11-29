@@ -72,8 +72,23 @@ Rotina cadastrada: segunda a sexta, 60 minutos por dia, alternando teoria, exerc
 
 Os testes foram demonstrados no ChatGPT a partir das instruções recuperadas do Notion. Não representam execução independente no Notion AI. O cenário de 25% é simulado; o registro inicial permanece em 0%. A rotina de 60 minutos inclui a margem sugerida no teste.
 
-## Evidências e próximos passos
-As cinco bases, seus registros fictícios e seis habilidades foram criados no Notion. Capturas reais do Planner e de uma resposta de habilidade ainda precisam ser incluídas, sem dados pessoais. Não há imagens referenciadas enquanto elas não estiverem disponíveis. O repositório deve ser público e verificado sem login antes da entrega.
+## Evidências reais
+
+As capturas abaixo foram recortadas para preservar a privacidade. O plano de ação mostra oito registros, com a coluna de tarefas parcialmente fora da área visível.
+
+### Planner
+![Planner](01-planner.jpg)
+
+### Plano de ação
+![Plano de ação](02-plano-de-acao.jpg)
+
+### Habilidade ativada
+![Goal Builder](03-goal-builder.jpg)
+
+### Execução no Notion AI
+![Teste Goal Builder](04-teste-goal-builder.jpg)
+
+O Goal Builder foi executado no Notion AI com a meta fictícia de aprender Java em 60 dias. A resposta propôs uma API de tarefas com Spring Boot e H2, aproximadamente 44 horas, critérios CRUD, validação, cinco testes e documentação. Motivação e prioridade foram explicitadas como informações ausentes ou sugestões. As demais habilidades possuem demonstrações textuais no ChatGPT, não testes independentes no Notion AI.
 
 ## Evoluções possíveis
 Revisão semanal agendada, integração com calendário, cálculo automático de progresso e novos casos de uso.
